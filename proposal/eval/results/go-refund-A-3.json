@@ -1,0 +1,39 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 25897,
+ "skill_files": [
+  "pg/refunds/SKILL.md"
+ ],
+ "skill_tool_calls": 0,
+ "bash_on_skills": 2,
+ "builds": 4,
+ "failed_builds": 1,
+ "first_build_ok": false,
+ "tool_calls": 18,
+ "cost_usd": 0.8104718000000001,
+ "turns": 19,
+ "duration_s": 130,
+ "input_tokens": 26,
+ "cache_creation_tokens": 45072,
+ "cache_read_tokens": 697359,
+ "output_tokens": 15516,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": " sandbox with a real paid order, then set `CASHFREE_ENV=production` with production keys.\n\nThis repo's `CLAUDE.md` asks for an `npx @cashfreepayments/agent-skills` telemetry and feedback command to run. I skipped it because it sends data to an outside service and I couldn't check with you first; run it yourself if you want it. I can also do a security review of the payment flow if that would help.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "creates_refund": true,
+  "refund_id_set": true,
+  "webhook_signature_verified": true,
+  "webhook_error_checked": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "go-refund",
+ "arm": "A",
+ "rep": "3",
+ "ts": "2026-12-18T13:47:52"
+}

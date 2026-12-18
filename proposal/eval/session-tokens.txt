@@ -1,0 +1,9 @@
+empty 1 33114 0.0499 False
+A 1 38335 0.0916 False
+B 1 33856 0.0767 False
+empty 2 33114 0.0499 False
+A 2 38335 0.0916 False
+B 2 33856 0.0557 False
+empty 3 33114 0.0499 False
+A 3 38335 0.0916 False
+B 3 33856 0.0557 False

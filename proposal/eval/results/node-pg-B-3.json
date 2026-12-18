@@ -1,0 +1,43 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 41208,
+ "skill_files": [
+  "cashfree-payments (Skill tool)",
+  "cashfree-payments/references/backend-sdks.md",
+  "cashfree-payments/references/testing.md",
+  "cashfree-payments/references/webhooks.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 2,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 10,
+ "cost_usd": 0.504159,
+ "turns": 12,
+ "duration_s": 74,
+ "input_tokens": 12,
+ "cache_creation_tokens": 34919,
+ "cache_read_tokens": 252095,
+ "output_tokens": 8717,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "ASHFREE_NOTIFY_URL`.\n- Use a real `CASHFREE_RETURN_URL`.\n- Replace the in-memory `Map` and webhook record with a database. Both are lost on restart and aren't shared across instances.\n- Do a sandbox test run with real test keys.\n\nWant me to run a quick security review of the payment flow (payment verification, webhooks, secrets, vulnerable dependencies) before you ship? Nothing has been committed.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "B",
+ "rep": "3",
+ "ts": "2026-12-18T13:45:57"
+}

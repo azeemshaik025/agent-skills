@@ -1,0 +1,23 @@
+runs: 30
+arm   cost $  turns  secs skill KB builds failed 1st ok start report out tok cache rd
+A      0.601   13.1    89     22.7   1.87   0.20   0.87     0      0   10208   441869
+     total $9.02; checks passed 126/126
+B      0.615   14.1    91     34.6   1.73   0.40   0.80     0      0   10509   461647
+     total $9.23; checks passed 126/126
+
+per task, mean cost $ (A / B) and skill KB (A / B):
+  node-pg       $0.61 / $0.57    28.6 /  39.2 KB   costs A [0.75, 0.5, 0.58] B [0.6, 0.6, 0.5]
+  go-refund     $0.80 / $0.80    18.7 /  29.9 KB   costs A [0.78, 0.8, 0.81] B [0.73, 0.82, 0.86]
+  py-payouts    $0.50 / $0.57    22.6 /  27.1 KB   costs A [0.5, 0.51, 0.49] B [0.6, 0.57, 0.53]
+  node-subs     $0.62 / $0.70    20.0 /  52.6 KB   costs A [0.67, 0.62, 0.58] B [0.72, 0.66, 0.71]
+  node-migrate  $0.48 / $0.44    23.5 /  24.3 KB   costs A [0.48, 0.43, 0.54] B [0.52, 0.36, 0.45]
+
+cost stdev A 0.129 B 0.136; diff of means +0.014
+
+skill files opened (first 3 runs per arm):
+  go-refund-A-1: ['pg/refunds/SKILL.md', 'pg/webhooks/SKILL.md']
+  go-refund-A-2: ['pg/refunds/SKILL.md']
+  go-refund-A-3: ['pg/refunds/SKILL.md']
+  go-refund-B-1: ['cashfree-payments (Skill tool)', 'cashfree-payments/references', 'cashfree-payments/references/backend-sdks.md', 'cashfree-payments/references/refunds.md', 'cashfree-payments/references/webhooks.md']
+  go-refund-B-2: ['cashfree-payments (Skill tool)', 'cashfree-payments/references', 'cashfree-payments/references/backend-sdks.md', 'cashfree-payments/references/refunds.md', 'cashfree-payments/references/webhooks.md']
+  go-refund-B-3: ['cashfree-payments (Skill tool)', 'cashfree-payments/references/backend-sdks.md', 'cashfree-payments/references/refunds.md', 'cashfree-payments/references/webhooks.md']

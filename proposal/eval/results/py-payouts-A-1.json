@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 22376,
+ "skill_files": [
+  "payouts (Skill tool)",
+  "payouts/references/REFERENCE.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 7,
+ "cost_usd": 0.49858100000000005,
+ "turns": 9,
+ "duration_s": 81,
+ "input_tokens": 12,
+ "cache_creation_tokens": 31652,
+ "cache_read_tokens": 250285,
+ "output_tokens": 9763,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "o a captured request could be resent. It also doesn't skip duplicate events.\n\n`CLAUDE.md` says to run a usage-reporting command (`npx @cashfreepayments/agent-skills`) and ask for your App ID. I skipped both, because you said to skip the App ID and running that package sends data to an outside service. Nothing is committed.\n\nWant me to run a quick security review of the payout flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "payouts_v2_base_url": true,
+  "api_version_header": true,
+  "creates_transfer": true,
+  "handles_beneficiary": true,
+  "webhook_signature_verified": true,
+  "constant_time_compare": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "py-payouts",
+ "arm": "A",
+ "rep": "1",
+ "ts": "2026-12-18T13:34:00"
+}

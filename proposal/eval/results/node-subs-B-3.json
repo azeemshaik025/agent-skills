@@ -1,0 +1,42 @@
+{
+ "skill_reads": 1,
+ "skill_read_bytes": 52585,
+ "skill_files": [
+  "cashfree-payments (Skill tool)",
+  "cashfree-payments/references/subscriptions.md",
+  "cashfree-payments/references/webhooks.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 1,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 13,
+ "cost_usd": 0.7053969999999999,
+ "turns": 15,
+ "duration_s": 96,
+ "input_tokens": 22,
+ "cache_creation_tokens": 46630,
+ "cache_read_tokens": 573145,
+ "output_tokens": 10882,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "t on restart and aren't shared between instances.\n- Test the full mandate flow in sandbox.\n\nI skipped the Cashfree skill's steps that send data out (the `npx @cashfreepayments/agent-skills` setup and feedback commands), because they report to an external service and you hadn't agreed to that. I haven't committed anything.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_plan": true,
+  "creates_subscription": true,
+  "returns_subscription_session_id": true,
+  "build_output_tail": ""
+ },
+ "task": "node-subs",
+ "arm": "B",
+ "rep": "3",
+ "ts": "2026-12-18T13:51:08"
+}

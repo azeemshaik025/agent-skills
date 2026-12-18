@@ -1,0 +1,40 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 28480,
+ "skill_files": [
+  "pg/refunds/SKILL.md",
+  "pg/webhooks/SKILL.md"
+ ],
+ "skill_tool_calls": 0,
+ "bash_on_skills": 2,
+ "builds": 3,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 15,
+ "cost_usd": 0.7779406000000001,
+ "turns": 16,
+ "duration_s": 139,
+ "input_tokens": 22,
+ "cache_creation_tokens": 45738,
+ "cache_read_tokens": 569443,
+ "output_tokens": 14903,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "ts/agent-skills` telemetry/feedback command. I didn't run it, since you didn't ask for it and it sends data out.\n\nBefore going live you still need to:\n- run an end-to-end test in sandbox with real keys;\n- register the webhook URL in the Cashfree dashboard;\n- switch to the production keys and set `CASHFREE_ENV=production`.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "creates_refund": true,
+  "refund_id_set": true,
+  "webhook_signature_verified": true,
+  "webhook_error_checked": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "go-refund",
+ "arm": "A",
+ "rep": "1",
+ "ts": "2026-12-18T13:33:02"
+}

@@ -1,0 +1,41 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 32962,
+ "skill_files": [
+  "cashfree-payments (Skill tool)",
+  "cashfree-payments/references"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 1,
+ "builds": 3,
+ "failed_builds": 1,
+ "first_build_ok": false,
+ "tool_calls": 13,
+ "cost_usd": 0.6018232000000001,
+ "turns": 15,
+ "duration_s": 95,
+ "input_tokens": 18,
+ "cache_creation_tokens": 36672,
+ "cache_read_tokens": 414276,
+ "output_tokens": 11276,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "shboard (API version `2025-01-01`).\n- Whitelist your frontend's domain with Cashfree.\n- Switch to production keys and set `CASHFREE_ENV=production`.\n- Replace the in-memory `Map` with a real database.\n- Check which payment methods are enabled on your account once you have credentials. I assumed cards, UPI and net banking.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "B",
+ "rep": "2",
+ "ts": "2026-12-18T13:39:11"
+}

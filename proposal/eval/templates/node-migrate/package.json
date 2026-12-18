@@ -1,0 +1,17 @@
+{
+  "name": "shop-api",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cashfree-pg": "6.0.6",
+    "express": "^4.21.2",
+    "razorpay": "^2.9.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  }
+}

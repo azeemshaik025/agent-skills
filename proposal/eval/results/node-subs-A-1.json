@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 29351,
+ "skill_files": [
+  "getting-started/SKILL.md",
+  "subscriptions (Skill tool)",
+  "subscriptions/references/REFERENCE.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 3,
+ "builds": 2,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 13,
+ "cost_usd": 0.6666451999999999,
+ "turns": 15,
+ "duration_s": 100,
+ "input_tokens": 20,
+ "cache_creation_tokens": 42179,
+ "cache_read_tokens": 497766,
+ "output_tokens": 11479,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "st the full flow in sandbox with real keys.\n- Move the Map to a database, since everything in it is lost on restart.\n- Set `CASHFREE_ENV=production` with the production keys.\n- Nothing raises the monthly charges yet: you'll need the `SubsCreatePayment` call, or a check of Cashfree's auto-debit settings for periodic plans.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_plan": true,
+  "creates_subscription": true,
+  "returns_subscription_session_id": true,
+  "build_output_tail": ""
+ },
+ "task": "node-subs",
+ "arm": "A",
+ "rep": "1",
+ "ts": "2026-12-18T13:35:42"
+}

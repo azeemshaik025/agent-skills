@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 23513,
+ "skill_files": [
+  "migrate-from-razorpay (Skill tool)"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 0,
+ "builds": 2,
+ "failed_builds": 1,
+ "first_build_ok": true,
+ "tool_calls": 7,
+ "cost_usd": 0.47704799999999997,
+ "turns": 9,
+ "duration_s": 61,
+ "input_tokens": 12,
+ "cache_creation_tokens": 36026,
+ "cache_read_tokens": 284160,
+ "output_tokens": 6598,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "u said to skip. Since you couldn't answer questions, I didn't run either one.\n\n**Before going live:**\n- Register the webhook URL in the Cashfree dashboard.\n- Allow Cashfree's IP addresses through your firewall.\n- Run a test payment end to end in sandbox.\n- The order store is still in memory, so orders are lost on restart.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "razorpay_removed": true,
+  "routes_kept": true,
+  "build_output_tail": ""
+ },
+ "task": "node-migrate",
+ "arm": "A",
+ "rep": "1",
+ "ts": "2026-12-18T13:36:46"
+}

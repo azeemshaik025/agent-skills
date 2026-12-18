@@ -1,0 +1,39 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 1772,
+ "skill_files": [
+  "pg/refunds/SKILL.md"
+ ],
+ "skill_tool_calls": 0,
+ "bash_on_skills": 1,
+ "builds": 2,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 12,
+ "cost_usd": 0.7976184,
+ "turns": 13,
+ "duration_s": 107,
+ "input_tokens": 22,
+ "cache_creation_tokens": 52824,
+ "cache_read_tokens": 609992,
+ "output_tokens": 12647,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "ed, so storing processed delivery IDs would be needed before the webhook does more than log.\n- **Signature comparison:** the SDK compares signatures with a plain `==` rather than a constant-time comparison. That's minor, but you could check the signature yourself with `hmac.Equal` if you want to be strict.\n\nFiles: `main.go` (route setup), plus the new `cashfree.go`, `refunds.go` and `webhooks.go`.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "creates_refund": true,
+  "refund_id_set": true,
+  "webhook_signature_verified": true,
+  "webhook_error_checked": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "go-refund",
+ "arm": "A",
+ "rep": "2",
+ "ts": "2026-12-18T13:39:53"
+}

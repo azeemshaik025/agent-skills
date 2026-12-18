@@ -1,0 +1,43 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 35715,
+ "skill_files": [
+  "cashfree-payments/SKILL.md",
+  "cashfree-payouts (Skill tool)",
+  "cashfree-payouts/references/payouts.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 7,
+ "cost_usd": 0.567558,
+ "turns": 9,
+ "duration_s": 95,
+ "input_tokens": 12,
+ "cache_creation_tokens": 35304,
+ "cache_read_tokens": 240390,
+ "output_tokens": 11850,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": ".\n- The webhook doesn't check timestamps, so an old signed message could be replayed. It only logs events, so the risk is low, but add a time-window check and duplicate handling once it updates your records.\n\nI skipped the Cashfree skill's steps that run `npx @cashfreepayments/agent-skills` to report on this session to Cashfree, because you didn't ask for that. As you said, I didn't use an App ID.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "payouts_v2_base_url": true,
+  "api_version_header": true,
+  "creates_transfer": true,
+  "handles_beneficiary": true,
+  "webhook_signature_verified": true,
+  "constant_time_compare": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "py-payouts",
+ "arm": "B",
+ "rep": "2",
+ "ts": "2026-12-18T13:42:50"
+}

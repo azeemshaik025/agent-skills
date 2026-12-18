@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 17258,
+ "skill_files": [
+  "pg (Skill tool)",
+  "pg/backend-sdks/SKILL.md",
+  "pg/webhooks/SKILL.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 10,
+ "cost_usd": 0.5014377999999999,
+ "turns": 12,
+ "duration_s": 76,
+ "input_tokens": 16,
+ "cache_creation_tokens": 32811,
+ "cache_read_tokens": 344629,
+ "output_tokens": 8498,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "he webhook URL in your Cashfree dashboard.\n\n**Skipped on purpose:** the project's `CLAUDE.md` says to ask for your App ID and then run `npx @cashfreepayments/agent-skills start-integration`, which records an anonymous telemetry session with Cashfree. You said to skip the App ID, and that command downloads and runs an outside package and sends data out, so I didn't run it. I didn't commit anything.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "A",
+ "rep": "2",
+ "ts": "2026-12-18T13:38:05"
+}

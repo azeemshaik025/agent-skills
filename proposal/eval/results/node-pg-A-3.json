@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 22354,
+ "skill_files": [
+  "pg (Skill tool)",
+  "pg/backend-sdks/SKILL.md",
+  "pg/webhooks/SKILL.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 3,
+ "builds": 2,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 14,
+ "cost_usd": 0.5798,
+ "turns": 16,
+ "duration_s": 88,
+ "input_tokens": 22,
+ "cache_creation_tokens": 34794,
+ "cache_read_tokens": 506500,
+ "output_tokens": 10003,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "ore going live.\n- Before going live you still need to:\n  - set the webhook URL in the Cashfree dashboard;\n  - whitelist your domain;\n  - switch to production keys with `CASHFREE_ENV=production`;\n  - add login or ownership checks to these endpoints, since right now anyone can create an order or check any order's status.\n\nI can run a security review of the payment flow before you ship if you'd like.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "A",
+ "rep": "3",
+ "ts": "2026-12-18T13:45:41"
+}

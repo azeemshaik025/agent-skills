@@ -1,0 +1,41 @@
+{
+ "skill_reads": 1,
+ "skill_read_bytes": 43555,
+ "skill_files": [
+  "cashfree-payments (Skill tool)",
+  "cashfree-payments/references"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 1,
+ "builds": 2,
+ "failed_builds": 1,
+ "first_build_ok": true,
+ "tool_calls": 13,
+ "cost_usd": 0.6044096000000001,
+ "turns": 15,
+ "duration_s": 87,
+ "input_tokens": 18,
+ "cache_creation_tokens": 40104,
+ "cache_read_tokens": 421928,
+ "output_tokens": 9956,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "`. Orders and the record of handled webhooks are lost on restart and aren't shared between instances.\n- Add authentication. Anyone with an order ID can check its status, and the order endpoint trusts whatever `customerId` it's sent.\n- Restrict the webhook route to Cashfree's IP addresses at your firewall, if you have one.\n\nWant me to run a quick security review of the payment flow before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "B",
+ "rep": "1",
+ "ts": "2026-12-18T13:26:45"
+}

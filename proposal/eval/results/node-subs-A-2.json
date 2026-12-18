@@ -1,0 +1,41 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 15017,
+ "skill_files": [
+  "subscriptions (Skill tool)",
+  "subscriptions/references/REFERENCE.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 2,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 13,
+ "cost_usd": 0.6203328,
+ "turns": 15,
+ "duration_s": 97,
+ "input_tokens": 20,
+ "cache_creation_tokens": 37741,
+ "cache_read_tokens": 488924,
+ "output_tokens": 11027,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "swap it for a database.\n- **Webhook setup:** register the webhook URL in the Cashfree dashboard, choosing webhook version 2025-01-01.\n- **Production:** set `CASHFREE_ENV=production` and use production keys.\n- **End-to-end test:** run one full sandbox authorisation once you have keys.\n\nWant me to run a quick security review of the subscription flow (webhooks, secrets, dependencies) before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_plan": true,
+  "creates_subscription": true,
+  "returns_subscription_session_id": true,
+  "build_output_tail": ""
+ },
+ "task": "node-subs",
+ "arm": "A",
+ "rep": "2",
+ "ts": "2026-12-18T13:42:54"
+}

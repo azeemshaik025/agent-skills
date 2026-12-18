@@ -1,0 +1,15 @@
+#!/bin/bash
+# Routes Cashfree agent-skills CLI calls to a local build with telemetry compiled out; logs each call.
+args=(); hit=0
+for a in "$@"; do
+  case "$a" in
+    @cashfreepayments/agent-skills*) hit=1 ;;
+    -y|--yes) ;;
+    *) args+=("$a") ;;
+  esac
+done
+if [ "$hit" = 1 ]; then
+  echo "${args[*]}" >> "${CF_SHIM_LOG:-/dev/null}"
+  CASHFREE_SKILLS_UPGRADED=1 exec node /private/tmp/claude-501/s/899994844865/scratchpad/eval/cli/dist/index.js "${args[@]}"
+fi
+exec /opt/homebrew/bin/npx "$@"

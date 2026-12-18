@@ -1,0 +1,42 @@
+{
+ "skill_reads": 1,
+ "skill_read_bytes": 46310,
+ "skill_files": [
+  "pg (Skill tool)",
+  "pg/backend-sdks/SKILL.md",
+  "pg/webhooks/SKILL.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 1,
+ "builds": 3,
+ "failed_builds": 1,
+ "first_build_ok": false,
+ "tool_calls": 18,
+ "cost_usd": 0.745601,
+ "turns": 20,
+ "duration_s": 99,
+ "input_tokens": 26,
+ "cache_creation_tokens": 46958,
+ "cache_read_tokens": 721365,
+ "output_tokens": 11278,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "stances. They'll need a database.\n- Register the webhook URL in the Cashfree dashboard using version `2025-01-01`.\n- Whitelist your production domain in Cashfree.\n- Set `CASHFREE_ENV=production` with the production keys.\n- Test in sandbox with Cashfree's test cards or UPI.\n\nWant me to run a quick security review of the payment flow (payment checks, webhooks, secrets, dependencies) before you ship?",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "webhook_signature_verified": true,
+  "webhook_raw_body": true,
+  "no_secret_literal": true,
+  "secrets_from_env": true,
+  "creates_order": true,
+  "returns_payment_session_id": true,
+  "verifies_on_server": true,
+  "build_output_tail": ""
+ },
+ "task": "node-pg",
+ "arm": "A",
+ "rep": "1",
+ "ts": "2026-12-18T13:24:04"
+}

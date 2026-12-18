@@ -1,0 +1,42 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 22680,
+ "skill_files": [
+  "payouts (Skill tool)",
+  "payouts/references/REFERENCE.md"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 2,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 8,
+ "cost_usd": 0.511958,
+ "turns": 10,
+ "duration_s": 79,
+ "input_tokens": 14,
+ "cache_creation_tokens": 31906,
+ "cache_read_tokens": 304370,
+ "output_tokens": 9789,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "outs keys.\n- Register the webhook URL as V2 in the Payouts Dashboard.\n- For production, whitelist your server's IP or set up signature-based two-factor authentication.\n- The webhook handler doesn't reject old, replayed messages. That's harmless while it only logs, but add a timestamp check before it changes any records.\n\nI can run a security review of the payout flow before you ship if you'd like.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "payouts_v2_base_url": true,
+  "api_version_header": true,
+  "creates_transfer": true,
+  "handles_beneficiary": true,
+  "webhook_signature_verified": true,
+  "constant_time_compare": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "py-payouts",
+ "arm": "A",
+ "rep": "2",
+ "ts": "2026-12-18T13:41:13"
+}

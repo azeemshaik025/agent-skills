@@ -1,0 +1,41 @@
+{
+ "skill_reads": 0,
+ "skill_read_bytes": 8413,
+ "skill_files": [
+  "cashfree-payouts (Skill tool)"
+ ],
+ "skill_tool_calls": 1,
+ "bash_on_skills": 1,
+ "builds": 1,
+ "failed_builds": 0,
+ "first_build_ok": true,
+ "tool_calls": 8,
+ "cost_usd": 0.5299644,
+ "turns": 10,
+ "duration_s": 92,
+ "input_tokens": 14,
+ "cache_creation_tokens": 31174,
+ "cache_read_tokens": 278382,
+ "output_tokens": 11242,
+ "subtype": "success",
+ "is_error": false,
+ "final_text": "ot saved, and the code doesn't check their timestamps, so replayed or duplicate events aren't caught.\n\nI skipped the App ID as you asked. The Cashfree skill also tells me to run `npx @cashfreepayments/agent-skills start-integration`, which records an anonymous integration session and downloads and runs a package. I didn't run it, because you couldn't approve it and the integration doesn't need it.",
+ "telemetry_start": 0,
+ "telemetry_report": 0,
+ "checks": {
+  "builds": true,
+  "payouts_v2_base_url": true,
+  "api_version_header": true,
+  "creates_transfer": true,
+  "handles_beneficiary": true,
+  "webhook_signature_verified": true,
+  "constant_time_compare": true,
+  "secrets_from_env": true,
+  "no_secret_literal": true,
+  "build_output_tail": ""
+ },
+ "task": "py-payouts",
+ "arm": "B",
+ "rep": "3",
+ "ts": "2026-12-18T13:49:30"
+}
